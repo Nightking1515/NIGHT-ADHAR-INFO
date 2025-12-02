@@ -111,7 +111,7 @@ def show_result(parsed, number):
         print_colored(json.dumps(parsed, indent=2, ensure_ascii=False))
 
     print(Fore.RED + "\n⚡ Made by NIGHT EXPLOITS")
-    print(Fore.BLUE + "👉 Join: https://t.me/artsforbot\n")
+    print(Fore.BLUE + "👉 Join: https://t.me/nightools\n")
 
 # === Main ===
 def main():
